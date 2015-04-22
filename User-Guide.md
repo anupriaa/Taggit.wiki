@@ -1,6 +1,6 @@
 Taggit is in the early stages of development, so not many pages are ready as of yet. But i'm sure in a few days it will be a fully functional application.
 
-You can view the currently deployed release [here](http://www.taggit.website/EnterUrl).
+You can view the currently deployed release [here](http://www.taggit.website/).
 
 #Adding website address.
 Once you enter the url, it is added to the database and its is automatically tagged with associated keywords. 
