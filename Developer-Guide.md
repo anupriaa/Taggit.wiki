@@ -35,7 +35,7 @@ The project makes use of a few third party APIs. They can be found in the /lib/ 
 # Deploying the Application on Heroku
 As afore mentioned, a heroku account will be required for this step. Once you have the account and have installed heroku toolbelt its pretty simple.
 1. Open the terminal window and go to the directory where the repository is saved.
-2. Type 'heroku create'.This command creates a new application with an HTTP (and HTTPS) endpoint and Git endpoint for your application.
+2. Type 'heroku create'.This command creates a new application with an HTTP (and HTTPS) endpoint and Git endpoint           for your application.
 3. To deploy the application on heroku, type in 'git push heroku master'.
 4. Retrieve your application at the specified URL.
 5. To deploy gain after a few changes, just repeat step 4.
