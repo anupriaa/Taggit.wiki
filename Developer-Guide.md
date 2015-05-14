@@ -7,6 +7,10 @@ Java JDK can be downloaded from [https://java.com/en/download/](https://java.com
 * ## Play! Framework
 This project was developed using Play framework version 2.3.8. It can be installed from [here](https://www.playframework.com/download). The required documentation is present [here](https://www.playframework.com/documentation/2.3.x/Home).
 
+* ## PostgreSQL 9.3
+PostgreSQL 9.3 can be installed by following the instructions [here](http://www.postgresql.org/download).
+This version of PostgreSql should be used to match the current default version of PostgreSQL provided by Heroku.
+
 * ## Alchemy API Key
 A key will be required for the API used. It can be obtained from the [site](http://www.alchemyapi.com/api/register.html) for free. 
 
@@ -44,10 +48,11 @@ As afore mentioned, a heroku account will be required for this step. Once you ha
 This application uses the Model-View-Controller design pattern in Play. 
 
 ## Model
-The model currently has three entities- entries, url information and keywords. As the name suggests, the entries correspond to every url the user tags. Url information saves the information of the url tagged, like the type of url and the url id. The keyword entity save the keywords associated with the tagged url.
+The model currently has four entities- user information, entries, url information and keywords. As the name suggests, the user information stores the firstname, last name, email and password of the user. The password is stored in encrypted form. This table also stores the keyword cloud associated with each user.
+The entries correspond to every url the user tags. Url information saves the information of the url tagged, like the type of url and the url id. The keyword entity saves the keywords associated with the tagged url.
 
 ##View
-View contains the scala html files corresponding to the search page. It also has the form backing classes.Currently it has a search page where user can enter single or multiple keywords and it gets a list of urls associated with the keywords.
+View contains the scala html files corresponding to each page. It also has the form backing classes.Currently it has a search page where user can enter single or multiple keywords and it gets a list of urls associated with the keywords.
 
 ##Controller
 The controller processes all the requests. It also performs different functions on the url to extract the relevant keywords from the url. To extract the keywords, it uses different APIs.The search request is sent using a POST request which retrieves the relevant urls associated with the keyword entered by the user.
