@@ -1,6 +1,13 @@
-Taggit is in the early stages of development, so not many pages are ready as of yet. But i'm sure in a few days it will be a fully functional application.
 
-You can view the currently deployed release [here](http://www.taggit.website/).
+With Taggit you can save any website you like just with a click.
+Here are a few simple guidelines to use Taggit! effectively.
+* Add the bookmarklet to your bookmarks.
+*  Just click on the bookmarklet, When you want to save a website.
+*  And later search your added websites using keywords displayed in your personal keyword cloud.
+*  Or you can take a look at all your links by going to My Links.
+*  Any other question, read our faqs.
+
+So without further delay, start using [Taggit](https://www.taggit.website/).
 
 #Home
 The Home page gives a brief introduction to the features and functionality of the website.
@@ -16,6 +23,12 @@ The user needs to sign up to utilize the functionality of the Application. Its a
 Once the user has signed up, he/she needs to login in the Application.
 
 ![Enter Url](https://github.com/anupriaa/Taggit/blob/master/doc/images/Login.png)
+
+
+#Welcome Page
+Once the user has signed upa nd logs in for the first time in the Application, he/she is directed to the welcome page.It summarizes how to get started with the application.
+
+![Enter Url](https://github.com/anupriaa/Taggit/blob/master/doc/images/Welcome.png)
 
 
 #Bookmarklet
@@ -51,3 +64,9 @@ This page displays all the links associated with the user.
 
 ![Enter Keywords](https://github.com/anupriaa/Taggit/blob/master/doc/images/MyLinks.png)
 
+
+#Faqs
+This page displays the faqs.
+
+
+![Enter Keywords](https://github.com/anupriaa/Taggit/blob/master/doc/images/Faqs.png)
