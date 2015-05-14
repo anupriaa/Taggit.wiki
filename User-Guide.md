@@ -69,4 +69,4 @@ This page displays all the links associated with the user.
 This page displays the faqs.
 
 
-![Enter Keywords](https://github.com/anupriaa/Taggit/blob/master/doc/images/Faqs.png)
+![Enter Keywords](https://github.com/anupriaa/Taggit/blob/master/doc/images/Faq.png)
