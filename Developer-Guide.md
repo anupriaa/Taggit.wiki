@@ -50,6 +50,8 @@ This application uses the Model-View-Controller design pattern in Play.
 ## Model
 The model currently has four entities- user information, entries, url information and keywords. As the name suggests, the user information stores the firstname, last name, email and password of the user. The password is stored in encrypted form. This table also stores the keyword cloud associated with each user.
 The entries correspond to every url the user tags. Url information saves the information of the url tagged, like the type of url and the url id. The keyword entity saves the keywords associated with the tagged url.
+The entity Relationship Diagram for this application is as follows:
+![ER diagram](https://raw.githubusercontent.com/anupriaa/Taggit/master/doc/images/Taggit%20ER.png)
 
 ##View
 View contains the scala html files corresponding to each page. It also has the form backing classes.Currently it has a search page where user can enter single or multiple keywords and it gets a list of urls associated with the keywords.
